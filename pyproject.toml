@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbclaims"
+version = "0.1.0"
+description = "Check that numbers stated in a notebook's markdown appear in its code outputs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Parth Kaushik" }]
+dependencies = []
+
+[project.scripts]
+nbclaims = "nbclaims:main"
+
+[tool.setuptools]
+py-modules = ["nbclaims"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = ["examples"]
