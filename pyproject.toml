@@ -13,6 +13,10 @@ license-files = ["LICENSE"]
 authors = [{ name = "Parth Kaushik" }]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/Parth-Kdot/nbclaims"
+Issues = "https://github.com/Parth-Kdot/nbclaims/issues"
+
 [project.scripts]
 nbclaims = "nbclaims:main"
 
